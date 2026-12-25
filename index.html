@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>劉明祿 Laurel Liu</title>
+<meta name="description" content="劉明祿（Laurel Liu）的個人主頁：研究、系統作品、經歷與論文。Ming-Lu (Laurel) Liu: research, systems, experience and publications.">
+<meta property="og:title" content="劉明祿 Laurel Liu｜讓研究走出論文，走進現場">
+<meta property="og:description" content="我想開發系統，解決真實世界的問題。">
+<meta property="og:image" content="https://laurel-liu.github.io/video-poster.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+html:root{color-scheme:light!important}
+:root{--bg:#fff;--ink:#1c1f25;--text:#5b616b;--blue:#4396fb;--deep:#1766cf;--grey:#f2f2f2;--line:#e8ebf0;--tint:#e9f3ff;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Onest,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h2,h3{text-wrap:balance}
+h1,h2,h3,b{color:var(--ink);font-weight:700}
+h1{font-size:clamp(36px,4.5vw,58px);line-height:1.22;letter-spacing:-.02em}
+h1 span{display:block}
+@media(min-width:761px){h1{font-size:clamp(28px,3.7vw,48px)}}h1:lang(en) span+span{display:inline}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.2;letter-spacing:-.02em}
+h3{font-size:20px;line-height:1.45;letter-spacing:-.01em}
+small{font-size:14px}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,104px)}
+.note{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+
+/* buttons */
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:16px;background:var(--grey);color:var(--ink);font-weight:500;text-decoration:none;white-space:nowrap;transition:background .2s,transform .25s var(--ease)}
+.btn:hover{background:var(--line);transform:translateY(-2px)}
+.btn:active{transform:scale(.96)}
+.btn.main{background:var(--blue);color:#0a1730;font-weight:700}
+.btn.main:hover{background:#69adff}
+.btn .ar{transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.22;transform:scale(0);pointer-events:none;animation:rip .6s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+.round{position:relative;overflow:hidden;width:46px;height:46px;border-radius:50%;background:var(--grey);color:var(--ink);display:grid;place-items:center;flex:none;transition:background .2s,transform .25s var(--ease)}
+.round:hover{background:var(--blue)}.round:active{transform:scale(.9)}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid transparent;transition:border-color .2s}
+header.on{border-color:var(--line)}
+header .wrap{display:flex;align-items:center;gap:8px;height:68px}
+.logo{display:flex;align-items:center;min-height:44px;margin-right:auto;color:var(--ink);font-weight:700;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+nav{display:flex;align-items:center;gap:4px}
+nav a:not(.btn){position:relative;padding:10px 14px;color:var(--text);text-decoration:none;transition:color .2s}
+nav a:not(.btn)::after{content:"";position:absolute;inset:auto 14px 6px;height:2px;border-radius:2px;background:var(--blue);transform:scaleX(0);transition:transform .3s var(--ease)}
+nav a:not(.btn):hover,nav a.now{color:var(--ink)}
+nav a:not(.btn):hover::after,nav a.now::after{transform:none}
+nav .btn{min-height:44px;margin-left:6px}
+.lang{position:relative;display:grid;grid-template-columns:1fr 1fr;height:44px;padding:4px;border-radius:14px;background:var(--grey);color:var(--text);font-weight:500;font-size:15px}
+.lang::before{content:"";position:absolute;inset:4px auto 4px 4px;width:calc(50% - 4px);border-radius:11px;background:#fff;transition:transform .35s var(--ease)}
+.lang span{position:relative;display:grid;place-items:center;width:42px}
+:lang(zh-Hant) .lang span:first-child,:lang(en) .lang span:last-child{color:var(--ink)}
+:lang(en) .lang::before{transform:translateX(100%)}
+#menu{display:none}
+
+/* hero */
+.hero{padding-block:clamp(32px,5vw,72px) clamp(48px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center}
+.lead{margin:22px 0 32px;font-size:18px;max-width:30em}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.links{margin-top:28px;display:flex;flex-wrap:wrap;gap:4px 22px}
+.links a,.links button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;color:var(--ink);text-decoration:none;background:linear-gradient(var(--blue),var(--blue)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .3s var(--ease)}
+.links a:hover,.links button:hover{background-size:100% 2px}
+.me{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:64px;min-height:480px;padding:clamp(24px,3vw,40px);border-radius:36px;background:var(--blue);color:#0a1730}
+.me>svg{position:absolute;inset:0;width:100%;height:100%}.me>*:not(svg){position:relative}
+.nm{font-size:clamp(56px,7.5vw,100px);font-weight:700;line-height:1;letter-spacing:-.04em}.nm:lang(en){font-size:clamp(44px,5.4vw,76px)}.nm span{display:block}.nm small{display:block;margin-top:12px;font-size:20px;font-weight:500;letter-spacing:0}
+#facts li{padding:14px 0;border-top:1px solid #0a173040}#facts li:last-child{padding-bottom:0}#facts b{display:block;color:#0a1730;font-size:18px;line-height:1.5}
+#facts li{line-height:1.55}
+
+/* works */
+.head{margin-bottom:32px}
+.grid{display:grid;gap:clamp(40px,5vw,64px)}
+.card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;width:100%;padding:0;text-align:start}
+@keyframes in{from{opacity:.2;transform:translateY(14px)}}
+.pic{overflow:hidden;border-radius:32px;aspect-ratio:8/5;transition:border-radius .4s var(--ease)}
+.pic svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.card:hover .pic{border-radius:20px}.card:hover .pic svg{transform:scale(1.05)}
+.meta>*{display:block}
+.pic{position:relative}.pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}.card:hover .pic img{transform:scale(1.05)}
+.pic .play svg,.card:hover .play svg{width:30px;height:30px;transform:none}
+.play{position:absolute;left:20px;bottom:20px;width:68px;height:68px;border-radius:50%;background:var(--blue);display:grid;place-items:center;transition:transform .3s var(--ease)}.card:hover .play{transform:scale(1.12)}
+#film{display:block;width:100%;aspect-ratio:16/9;background:#0d1b26}#film[hidden]{display:none}
+.meta h3{font-size:clamp(24px,2.6vw,32px);line-height:1.3;margin:6px 0 10px}
+.go{display:flex!important;align-items:center;gap:14px;margin-top:22px;color:var(--ink);font-weight:500}
+.cmp{margin-top:24px}.cmp>span{display:grid;grid-template-columns:5.5em minmax(0,1fr);align-items:center;gap:12px;margin-top:8px;color:var(--ink)}
+.cmp i{display:flex;align-items:center;justify-content:flex-end;height:40px;padding:0 12px;border-radius:12px;background:var(--line);font-style:normal;font-weight:700;white-space:nowrap;min-width:5.6em}
+.cmp span+span i{background:var(--blue);color:#0a1730}
+.card:hover .round{background:var(--blue)}
+.round svg{transition:transform .3s var(--ease)}
+.card:hover .round svg{transform:rotate(-45deg)}
+
+/* about */
+.fill{background:#f6f8fb}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.about p{margin-top:20px;font-size:18px}
+.tl h3{padding-bottom:14px}
+.tl li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:18px 0;border-top:1px solid #dbe1ea}
+.tl b{display:block}
+
+.wide{grid-column:1/-1}#skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px 32px;margin:0;padding-top:20px;border-top:1px solid #dbe1ea}#skills dt{margin:0 0 4px}#skills dd{overflow-wrap:break-word}
+.group{display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,1fr);gap:8px clamp(24px,4vw,56px);padding:32px 0;border-top:1px solid var(--line)}
+.group>h3{font-size:22px}
+.job+.job{margin-top:32px}.job b{display:block;font-size:18px;line-height:1.5}.job small{display:block;margin:2px 0 8px}
+.job ul{list-style:disc;padding-left:1.2em}.job li+li{margin-top:6px}.job li::marker{color:var(--blue)}
+.pub{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center}.pub+.pub{margin-top:26px;padding-top:26px;border-top:1px solid var(--line)}
+.pub b{display:block;font-size:18px;line-height:1.5}.pub small{display:block;margin-top:4px}
+.ask{margin-top:40px;padding:clamp(24px,4vw,44px);border-radius:32px;background:var(--tint)}
+.ask p{margin-top:10px;color:var(--ink);font-size:clamp(20px,2.2vw,26px);line-height:1.55;max-width:34em}
+
+/* research, writing */
+/* contact */
+.end{background:var(--blue);color:#0a1730;border-radius:36px 36px 0 0}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end}
+.end h2{color:#0a1730;font-size:clamp(36px,5vw,60px)}
+.end p{margin-top:16px;font-size:18px}
+.end li{border-top:1px solid #0a173040}.end li:last-child{border-bottom:1px solid #0a173040}
+.end li>*{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;min-height:68px;padding:0 4px;text-decoration:none;font-weight:500;font-size:18px;text-align:start;transition:padding .3s var(--ease)}
+.end li>*:hover{padding-inline:16px}
+.end li span{overflow-wrap:anywhere;font-weight:400;font-size:16px;text-align:end}
+.end :focus-visible{outline-color:#0a1730}
+footer{background:var(--blue);color:#0a1730}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+
+dialog{width:min(1000px,calc(100% - 32px));max-height:calc(100% - 32px);padding:0;border:0;border-radius:32px;background:#fff;color:var(--text);overflow:auto}
+dialog::backdrop{background:#1c1f2599}
+dialog[open]{animation:in .4s var(--ease)}
+dialog .pic{border-radius:0;aspect-ratio:8/3}dialog .high img{object-position:50% 22%}dialog .strip{aspect-ratio:1093/214;min-height:130px;width:100%}
+.figs{display:flex;flex-wrap:wrap;gap:20px 16px;margin-top:28px}.figs figure{margin:0;flex-basis:0}.figs .fig{flex-basis:100%}.figs img{display:block;width:100%;height:auto;border-radius:12px}.figs .fig div{overflow-x:auto}.figs .fig img{min-width:760px;border-radius:0}.figs svg{display:block;width:100%;min-width:900px;height:auto}.figs figcaption{font-size:14px;margin-top:8px}
+.flow{list-style:none;counter-reset:f;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px}.flow li{counter-increment:f;background:#eef5ff;border-radius:18px;padding:18px;font-size:15px}.flow li::before{content:counter(f);display:grid;place-items:center;width:28px;height:28px;margin-bottom:10px;border-radius:50%;background:var(--blue);color:#0a1730;font-weight:700}.flow b{display:block;color:var(--ink);margin-bottom:2px}
+@media(max-width:600px){.figs .mid{flex-basis:100%}}
+dialog .in{padding:28px clamp(20px,4vw,36px) 36px}
+dialog h2{font-size:30px}dialog .pic[hidden]+[hidden]~.in h2,dialog .pic[hidden]+[hidden]~.in>small{display:block;padding-right:56px}
+dialog .x{position:absolute;top:16px;right:16px;background:#fff}
+dt{margin-top:18px;color:var(--ink);font-weight:700}
+#toast{position:fixed;z-index:20;left:50%;bottom:24px;max-width:calc(100% - 32px);padding:12px 20px;border:0;border-radius:16px;background:var(--ink);color:#fff;transform:translate(-50%,90px);opacity:0;transition:.35s var(--ease);pointer-events:none}
+#toast.on{transform:translate(-50%,0);opacity:1}
+
+@media(max-width:900px){
+ #menu{display:grid}
+ nav{position:absolute;inset:100% 0 auto;display:grid;padding:8px 18px 20px;background:#fff;border-bottom:1px solid var(--line);visibility:hidden;opacity:0;transform:translateY(-8px);transition:.25s var(--ease)}
+ nav.open{visibility:visible;opacity:1;transform:none}
+ nav a:not(.btn){padding:14px 4px;font-size:18px}nav a:not(.btn)::after{inset-inline:4px auto;width:28px}
+ nav .btn{margin:8px 0 0}
+}
+@media(max-width:760px){
+ .hero .wrap,.about,.end .wrap,.card{grid-template-columns:minmax(0,1fr)}
+ .pic{border-radius:26px}
+ .group{grid-template-columns:minmax(0,1fr);gap:18px}.pub{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:480px){.tl li{grid-template-columns:minmax(0,1fr)}.hero .btn{flex:1 1 auto;padding-inline:14px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap">
+ <a class="logo" href="#top">Ming-Lu Liu</a>
+ <nav id="nav">
+  <a href="#about" data-en="About">關於我</a>
+  <a href="#works" data-en="Works">作品</a>
+  <a href="#experience" data-en="Experience">經歷</a>
+  <a href="#research" data-en="Research">研究發表</a>
+  <a class="btn" href="#contact" data-en="Contact">聯絡我</a>
+ </nav>
+ <button class="lang" id="lang" aria-label="Switch to English"><span>中</span><span>EN</span></button>
+ <button class="round" id="menu" aria-controls="nav" aria-expanded="false" aria-label="選單"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7h14M3 13h14"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <div>
+  <h1><span data-en="Hi, I’m Laurel.">你好，我是 Laurel。</span><span data-en="Research that leaves the page">讓研究走出論文，</span> <span data-en="and enters the field.">走進現場。</span></h1>
+  <p class="lead" data-en="I want to build systems that solve real-world problems.">我想開發系統，解決真實世界的問題。</p>
+  <div class="row">
+   <a class="btn main" href="#works"><span data-en="See my works">看我的作品</span><span class="ar">→</span></a>
+   <a class="btn" href="#contact" data-en="Get in touch">與我聯絡</a>
+  </div>
+  <div class="links">
+   <a href="https://github.com/Laurel-Liu" target="_blank" rel="noopener">GitHub ↗</a>
+   <a href="https://www.linkedin.com/in/ming-lu-laurel-liu-b7a365255" target="_blank" rel="noopener">LinkedIn ↗</a>
+   <a href="https://doi.org/10.1016/j.ijdrr.2026.106411" target="_blank" rel="noopener"><span data-en="Journal paper ↗">期刊論文 ↗</span></a>
+  </div>
+ </div>
+ <div class="me">
+  <svg viewBox="0 0 520 560" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><circle cx="430" cy="90" r="330" fill="#549fff"/><circle cx="430" cy="90" r="250" fill="#69adff"/><circle cx="430" cy="90" r="175" fill="#8cc1ff"/><circle cx="430" cy="90" r="105" fill="#bcd9fb"/><circle cx="430" cy="90" r="44" fill="#fff"/></svg>
+  <p class="nm"><span data-en="Ming-Lu Liu">劉明祿</span><small>Laurel Liu</small></p>
+  <ul id="facts"></ul>
+ </div>
+</div></section>
+
+<section id="about" class="fill"><div class="wrap about">
+ <div><h2 data-en="About me">關於我</h2>
+  <p data-en="I set out to study structural engineering. In my senior year I wrote Arduino code to control four cameras for a bridge structural health monitoring project, and realised I could move toward software engineering.">我原本想讀結構工程。大四做橋梁結構健康檢測專題時，我寫 Arduino 程式控制四台相機自動拍攝，才發現自己可以往軟體工程走。</p>
+  <p data-en="During my master’s I built DRRGS, a system that drafts disaster response reports and is now used by a Water Resources Agency team. It convinced me that I want to make AI systems that work within real professional practice. When I build one, I care most about two things: what data the model bases its answers on, and whether professionals can check its output. People in the field can only rely on a report when they can trace its sources.">碩士期間，我開發了災害應變報告生成系統 DRRGS，後來由水利署團隊採用。這段經驗讓我確定，自己想做的是能融入專業現場的 AI 系統。開發時我最在意兩件事：模型根據哪些資料作答，以及專業人員能不能查核它的產出。報告查得到依據，現場的人才能放心使用。</p></div>
+ <div class="tl"><h3 data-en="Education">學歷</h3><ul id="edu"></ul></div>
+ <div class="tl wide"><h3 data-en="Skills and methods">技術與方法</h3><dl id="skills"></dl></div>
+</div></section>
+
+<section id="works"><div class="wrap">
+ <div class="head"><h2 data-en="Works">作品</h2></div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="experience"><div class="wrap"><div class="head"><h2 data-en="Experience">經歷</h2></div><div id="groups"></div></div></section>
+
+<section id="research" style="padding-top:0"><div class="wrap"><div class="head"><h2 data-en="Research">研究發表</h2></div><div id="pubs"></div>
+ <div class="ask"><h3 data-en="The system I want to keep building">我想要繼續開發的系統</h3><p data-en="An AI agent that interviews experts automatically, learns their purpose, priorities and judgment rules, and turns them into field reports that professionals can verify.">開發能自動訪談專家的 AI 代理，彙整專家的目的、優先順序和判斷規則，自動產出各場域的專業報告，並讓專業人員可以逐項查核。</p></div></div></section>
+</main>
+
+<section id="contact" class="end"><div class="wrap">
+ <div><h2 data-en="Let’s talk.">聊聊吧。</h2><p data-en="For collaborations, research exchange or questions about my works.">合作、研究交流，或想多了解我的作品，都歡迎來信。</p></div>
+ <ul>
+  <li><button id="mail">Email <span>lulu8994@gmail.com</span></button></li>
+  <li><a href="https://github.com/Laurel-Liu" target="_blank" rel="noopener">GitHub <span>Laurel-Liu ↗</span></a></li>
+  <li><a href="https://www.linkedin.com/in/ming-lu-laurel-liu-b7a365255" target="_blank" rel="noopener">LinkedIn <span>Ming-Lu (Laurel) Liu ↗</span></a></li>
+ </ul>
+</div></section>
+<footer><div class="wrap"><small>© 2026 Ming-Lu Liu (Laurel)</small><a href="#top" data-en="Back to top ↑">回到頂端 ↑</a></div></footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="pic" id="dpic"></div><video id="film" controls playsinline preload="none" poster="video-poster.jpg"><source src="drrgs-video.mp4" type="video/mp4"></video><button class="round x" id="close" aria-label="關閉">✕</button>
+ <div class="in"><small id="dk"></small><h2 id="dt"></h2><dl id="dd"></dl><div class="figs" id="figs"></div></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+{
+/* ===== 內容：每一項都是 [中文, English]，之後改這裡就好 ===== */
+/* 預警系統架構圖：big=詳細內容用，否則為作品封面 */
+const MOD=[[['資料擷取','Collection'],['定時下載','預報圖資'],['Scheduled','map downloads'],'M12 4v10m-4-4 4 4 4-4M5 18h14'],
+ [['影像處理','Imaging'],['色彩轉為','雨量數值'],['Colours into','rainfall values'],'M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9h.01'],
+ [['空間映射','Mapping'],['對應 368 個','鄉鎮市區'],['Values matched','to 368 townships'],'M12 21c4-4.500 6-7.700 6-11a6 6 0 0 0-12 0c0 3.300 2 6.500 6 11ZM12 12.500a2.500 2.500 0 1 0 0-5 2.500 2.500 0 0 0 0 5Z'],
+ [['雨量分級','Grading'],['判定各地','降雨等級'],['Rainfall level','for each area'],'M5 19v-5M12 19V9M19 19V4'],
+ [['機率分析','Probability'],['歷史驗證','與模式加權'],['Past events','and weighting'],'M4 17a8 8 0 0 1 16 0M12 17l4-5'],
+ [['預報推播','Alerts'],['門檻比對','與說明文字'],['Thresholds','and messages'],'M12 4a5 5 0 0 0-5 5v4l-2 3h14l-2-3V9a5 5 0 0 0-5-5ZM10 19.500h4']];
+const archSvg=big=>{
+ const T=(x,y,s,c,a,o='')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${c}" text-anchor="middle" ${o}>${a}</text>`,B='font-weight="700"',K='#1c1f25',G='#5b616b',U='#4396fb';
+ const ic=(d,x,y,s,c)=>`<path transform="translate(${x} ${y}) scale(${s})" d="${d}" fill="none" stroke="${c}" stroke-width="${big?2:1.9}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const ar=d=>`<path d="${d}" fill="none" stroke="${U}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const map=(x,y,k)=>{let o=`<g transform="translate(${x} ${y})"><rect x="8" y="-8" width="92" height="64" rx="10" fill="#cfe3ff"/><rect width="92" height="64" rx="10" fill="#fff" stroke="#a9cdff" stroke-width="2"/>`;
+  for(let r=0;r<3;r++)for(let c=0;c<5;c++){const d=Math.hypot(r-1-(k%2)*.6,c-1.2-k*.45);o+=`<rect x="${9+c*15.2}" y="${9+r*16}" width="13" height="14" rx="3" fill="${d<.8?'#1f62c4':d<1.6?U:d<2.5?'#a9cdff':'#e3efff'}"/>`}return o+'</g>'};
+ const line=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect width="100" height="100" rx="28" fill="${U}"/><path d="M50 24c-17 0-30 10-30 23s13 23 30 23c3 0 6 0 9-1l13 8-3-14c7-4 11-10 11-16 0-13-13-23-30-23Z" fill="#fff"/><path d="M37 47h.01M50 47h.01M63 47h.01" stroke="${U}" stroke-width="8" stroke-linecap="round"/></g>`;
+ if(!big){let o=`<svg viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="500" fill="#e8f1ff"/>`;
+  for(let k=0;k<5;k++)o+=map(96+k*127,52,k);
+  o+=ar('M400 130v26m-8-8 8 8 8-8')+'<rect x="60" y="172" width="680" height="282" rx="30" fill="#fff"/>';
+  MOD.forEach((m,k)=>{const x=84+(k%3)*216,y=194+(k>2)*122;o+=`<rect x="${x}" y="${y}" width="200" height="110" rx="20" fill="${k==5?U:'#eef5ff'}"/>`+ic(m[3],x+80,y+14,1.7,k==5?'#0a1730':'#1f62c4')+T(x+100,y+88,23,k==5?'#0a1730':K,t(m[0]),B)});
+  return o+'</svg>'}
+ let o=`<svg viewBox="0 0 1180 540" role="img" aria-label="${t(['系統架構圖：多種預報模式的圖資，每日四次經六個模組處理，最後由水利署 AI robot Diana 推播','Architecture: maps from several forecast models pass through six modules four times a day and are delivered by the Water Resources Agency’s AI robot Diana'])}"><rect width="1180" height="540" rx="28" fill="#f3f8ff"/>`;
+ o+=T(595,42,19,K,t(['多種預報模式資料來源','Forecast model sources']),B);
+ for(let k=0;k<5;k++)o+=map(261+k*142,70,k)+T(307+k*142,160,15,G,t(['模式 ','Model '])+(k+1));
+ o+=ar('M595 176v34m-9-9 9 9 9-9');
+ o+='<rect x="168" y="222" width="854" height="286" rx="26" fill="#fff" stroke="#cfe3ff" stroke-width="2"/>'+T(595,258,19,K,t(['多模式預報降雨圖資辨識預警系統','Rainfall map recognition and early-warning system']),B);
+ MOD.forEach((m,k)=>{const x=186+k*138;o+=`<rect x="${x}" y="282" width="128" height="202" rx="20" fill="#eef5ff"/><circle cx="${x+64}" cy="328" r="28" fill="${U}"/>`+ic(m[3],x+46,310,1.5,'#0a1730')+T(x+64,388,18,K,t(m[0]),B);
+  const l=t([m[1],m[2]]);o+=T(x+64,419,14.5,G,l[0])+T(x+64,440,14.5,G,l[1]);
+  if(k<5)o+=`<circle cx="${x+133}" cy="328" r="11" fill="#fff" stroke="#cfe3ff" stroke-width="2"/><path d="m${x+131} 323 5 5-5 5" fill="none" stroke="#1f62c4" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round"/>`});
+ o+=T(76,258,16,K,t(['每日定時執行','Four runs a day']),B);
+ ['01:30','07:30','13:30','19:30'].forEach((h,k)=>o+=`<rect x="28" y="${282+k*52}" width="96" height="40" rx="14" fill="#fff" stroke="#a9cdff" stroke-width="2"/>`+T(76,308+k*52,18,K,h,B));
+ o+=ar('M134 380h22m-8-8 8 8-8 8')+ar('M1032 380h22m-8-8 8 8-8 8');
+ return o+line(1070,318,.86)+T(1113,434,16,K,'AI robot',B)+T(1113,455,16,K,'Diana',B)+T(1113,478,14,G,t(['水利署','WRA, Taiwan']))+'</svg>'};
+const WORKS=[
+ {y:['碩士研究，2024.7 – 2025.7，水利署團隊自 2025 年起採用','Master’s research, Jul 2024 – Jul 2025, adopted by the agency’s team since 2025'],t:['DRRGS 災害應變報告生成系統','DRRGS: disaster response report generation'],
+  media:'<img src="video-poster.jpg" alt=""><span class="play"><svg width="30" height="30" fill="#0a1730"><path d="M9 4.5v21L26 15Z"/></svg></span>',film:1,
+  figs:[{s:'drrgs-abstract.jpg',w:2000,h:800,c:['論文圖文摘要','Graphical abstract'],cite:1},
+   {s:'drrgs-arch.jpg',w:1658,h:916,c:['系統架構流程圖','System architecture'],cite:1},
+   {s:'drrgs-rag.jpg',w:1943,h:1142,c:['RAG 與思維鏈的文字生成流程','RAG and chain-of-thought text generation workflow'],cite:1},
+   {s:'drrgs-flow.jpg',w:1659,h:1265,c:['系統介面與後端處理流程','System interface and backend processing flow'],cite:1},
+   {s:'drrgs-output.jpg',w:1942,h:1010,c:['系統自動產出的災害應變報告','Example of an automatically generated response report'],cite:1}],
+  d:['用大型語言模型，替經濟部水利署的災害應變支援團隊起草報告，再由專業人員審閱修改。','A large language model drafts reports for the disaster response support team of Taiwan’s Water Resources Agency; specialists then review and revise them.'],
+  cmp:[['製作一份颱風報告的時間（專家估計，含修改）','Time per typhoon report (expert estimate, revision included)'],[['人工','Manual'],36],['DRRGS',9.6]],
+  more:[[['問題','Problem'],['報告所需資料散在 6 個平台、16 個來源，人工彙整一份颱風或豪雨報告要花 0.5 到 3 個工作天。','Report data sits in 16 sources across 6 platforms. Compiling one typhoon or heavy rainfall report by hand took 0.5 to 3 workdays.']],
+   [['做法','Approach'],['系統自動蒐集資料，並先整理出每個章節真正需要的來源。六個模組共用一個資料目錄，從擷取、分析、視覺化、文字生成一路到組成 Word 報告。雨量圖不直接交給模型看，而是用 OpenCV 和 RANSAC 單應性轉換算出各行政區的降雨比例，模型再依數字撰寫。文字生成採用以 FAISS 檢索的分章節 RAG，加上四步驟思維鏈提示；提示內容來自我對水利署專家的訪談。','The system collects data automatically and curates the sources each section needs. Six modules share one data directory, from acquisition, analysis and visualization to text generation and Word assembly. Rainfall maps are not read by the model: OpenCV with RANSAC homography turns them into coverage ratios per administrative area, and the model writes from those numbers. Text generation uses section-oriented RAG with FAISS and four-step chain-of-thought prompts built from my interviews with agency experts.']],
+   [['評估','Evaluation'],['我比較了四種設定。採用 RAG 加思維鏈的版本，專業報告品質得分 0.86，基本 RAG 是 0.38（由 LLM 依專家審查標準評分）。純 LLM 的忠實度為 0.60，其他三種設定為 0.97 到 0.98。','I compared four configurations. RAG with chain-of-thought scored 0.86 on professional-report quality against 0.38 for basic RAG, as scored by an LLM judge using the experts’ review criteria. A pure LLM reached 0.60 on faithfulness; the other three reached 0.97 to 0.98.']],
+   [['成果','Outcome'],['颱風報告製作時間從 36 小時降到 9.6 小時，豪雨報告從 2 小時降到 0.73 小時。以 2024 年 100 場事件估算，全年工作量從 108 個工作天降到 17 個。10 位水利署人員給出 85.5 分的系統易用性評分（SUS）。','Typhoon reports went from 36 to 9.6 hours, and heavy rainfall reports from 2 to 0.73 hours. Across 100 events in 2024, the estimated annual workload fell from 108 to 17 workdays. Ten agency staff rated the system 85.5 on the System Usability Scale.']]]},
+ {y:['教學實踐研究，2024.7 – 2026.7','Teaching practice research, Jul 2024 – Jul 2026'],t:['在地化防災教育框架','Place-based disaster risk reduction education'],
+  media:'<img src="edu-cover.jpg" alt="">',top:'edu-sites.jpg',
+  d:['帶大一工程學生從台科大周邊的三個真實場域，學老屋、坡地與淹水風險。','First-year engineering students learn about old-building, slope and flood risk through three real sites around NTUST.'],
+  more:[[['做法','Approach'],['框架結合在地場域、防災桌遊、間隔複習和期末海報發表。學生以工程師的角色，在有限預算下替每個場域選擇防災措施，再用災害情境檢驗結果。','The framework combines local sites, a disaster board game, spaced review and a final poster presentation. Students act as engineers, choose protective measures for each site on a limited budget, then test them against disaster scenarios.']],
+   [['場域','Sites'],['溫羅汀街區看老舊建物與狹窄巷弄，寶藏巖看坡地與邊坡，蟾蜍山與瑠公圳遺址看排水與逕流。','Wen-Ro-Ting for old buildings and narrow streets, Treasure Hill for hillside settlement and slopes, Toad Mountain and the Liugong Canal remnants for drainage and runoff.']],
+   [['實施','Implementation'],['用於台科大營建工程系大一必修課，三個學期共 302 位學生。第一作者的期刊論文手稿準備中。','Used in a compulsory first-year course at NTUST with 302 students across three semesters. A first-author journal manuscript is in preparation.']]],
+  figs:[{s:'edu-map.jpg',w:1692,h:776,c:['三個在地學習場域與對應的防災重點','The three learning sites and their risk focus']}]},
+ {y:['長照線上學習平台，2025 – 2026','Long-term care e-learning platform, 2025 – 2026'],t:['長照平台 AI LINE 客服','AI LINE assistant for a long-term care platform'],
+  media:'<img src="line-cover.jpg" alt="">',top:0,
+  d:['我為長照學習平台建置 AI LINE 機器人，串接 MaiAgent API，並用 Apps Script 自動上傳客服資料。','I built an AI LINE bot for a long-term care learning platform, connected it to the MaiAgent API, and automated customer-service data uploads with Apps Script.'],
+  more:[[['資料自動匯入','Automated data import'],['客服同仁照常編輯 Google 試算表。Apps Script 偵測到修改後，過 5 分鐘自動匯入 MaiAgent 知識庫，不必手動上傳。','Staff keep editing the same Google Sheet. Apps Script detects each change and imports it into the MaiAgent knowledge base five minutes later, with no manual upload.']],
+   [['知識庫與提示詞','Knowledge base and prompts'],['知識庫由常見問答和平台網頁內容組成。提示詞分成角色設定、回覆準則與限制範圍、範例三部分。','The knowledge base combines common Q&A with content from the platform’s web pages. The prompt has three parts: role, response rules and limits, and examples.']],
+   [['測試與調整','Testing and tuning'],['我在測試階段比較 RAG 模式與 Agent 模式的回答，整理需要改善的地方，並加上載入動畫，讓使用者知道回覆正在生成。','During testing I compared answers from RAG mode and Agent mode, noted what needed improving, and added a loading animation so users know a reply is on its way.']]],
+  figs:[{en:1,flow:[[['Google 試算表','Google Sheets'],['客服同仁編輯常見問答','Staff edit the Q&A']],[['Apps Script','Apps Script'],['偵測修改，5 分鐘後上傳','Detects edits, uploads 5 minutes later']],[['MaiAgent 知識庫','MaiAgent knowledge base'],['保存問答與網頁內容','Stores Q&A and web content']],[['LINE 機器人','LINE bot'],['透過 API 回覆學員提問','Answers learners through the API']]],c:['從客服資料到 LINE 回覆的流程','From customer-service data to a LINE reply']},
+   {s:'line-import.jpg',w:1960,h:875,c:['客服問答自動匯入 MaiAgent 知識庫','Customer-service Q&A imported into the MaiAgent knowledge base']},
+   {s:'line-ui.jpg',w:2137,h:735,c:['LINE 智能客服測試畫面，其他使用者資料已遮蔽','LINE assistant during testing, with other users masked']}]},
+ {y:['研究計畫，協助撰寫','Research proposal, contributing writer'],t:['多模式預報降雨圖資辨識預警系統','Early warning from multi-model rainfall forecast maps'],
+  media:()=>archSvg(0),top:0,
+  d:['我協助撰寫的研究計畫：把多個氣象模式的降雨預報圖自動轉成各鄉鎮市區的雨量等級，讓應變人員提早 3 到 5 天準備。','A research proposal I helped write. It turns rainfall forecast maps from several weather models into rainfall levels for each township, so response teams can prepare three to five days ahead.'],
+  more:[[['要解決的問題','The problem'],['應變人員每天要登入多個平台，用肉眼比對數十張預報圖，費時又容易看錯顏色。','Response staff log in to several platforms every day and compare dozens of forecast maps by eye, which is slow and prone to misread colours.']],
+   [['設計方法','Approach'],['系統辨識圖上的 18 級色彩並換算成雨量，再疊合全台 368 個鄉鎮市區。接著用歷史資料檢驗各模式的準確度，加權算出可信程度。','The system reads 18 colour levels, converts them to rainfall, and overlays Taiwan’s 368 townships. It then checks each model against past events and weights them to estimate confidence.']],
+   [['目前階段','Status'],['這是研究計畫的設計內容。資料擷取到雨量分級已有原型，機率分析與預報推播仍在規劃中。','This describes the proposed design. A prototype covers data collection through rainfall grading; probability analysis and alert delivery were still planned.']]],
+  figs:[{svg:()=>archSvg(1),c:['系統架構圖','System architecture']}]},
+ {y:['大學部研究，2022.6 – 2023.6','Undergraduate research, Jun 2022 – Jun 2023'],t:['橋梁結構健康檢測：多相機自動拍攝','Bridge structural health monitoring: automated multi-camera capture'],
+  media:'<img src="crack-setup.jpg" alt="">',top:'crack-setup.jpg',
+  d:['用 Arduino 同時觸發四台相機，照片自動傳回電腦，再由機器學習程式找出裂縫。','An Arduino triggers four cameras at once, the photos download automatically, and a machine-learning program looks for cracks.'],
+  more:[[['問題','Problem'],['結構實驗時，控制台無法讓多台相機依設定秒數一起拍攝，每台拍到的張數不一致。','During structural tests, the console could not make several cameras shoot together at a set interval, so each ended up with a different number of photos.']],
+   [['我的角色','My role'],['這是八人團隊的大學專題，我撰寫控制相機的 Arduino 程式。','This was an eight-person undergraduate project. I wrote the Arduino code that controls the cameras.']],
+   [['做法','Approach'],['Arduino 透過繼電器觸發不同品牌的相機，Python 程式從無線記憶卡下載照片，再逐塊判斷影像裡有沒有裂縫。','The Arduino triggers cameras of different brands through a relay, a Python script downloads the photos from wireless memory cards, and a model checks each image block by block for cracks.']],
+   [['成果','Outcome'],['團隊比較多種繼電器，選出的光耦隔離繼電器能穩定每 2 秒拍一張，完整拍完 700 張。','The team compared several relays. The opto-isolated relay it chose held a steady two-second interval through all 700 shots.']]],
+  figs:[{s:'crack-wiring.jpg',w:1505,h:729,c:['Arduino 與繼電器配線圖','Arduino and relay wiring']},{s:'crack-result-1.jpg',w:448,h:448,c:['裂縫辨識輸出一','Crack detection output 1']},{s:'crack-result-2.jpg',w:448,h:448,c:['裂縫辨識輸出二','Crack detection output 2']}]}];
+const FACTS=[[['國立臺灣科技大學 營建工程碩士','M.S., Civil and Construction Engineering, NTUST'],['資訊科技組，2026 年畢業','Information Technology, 2026']],
+ [['IJDRR 期刊論文第一作者','First author, IJDRR journal paper'],['2026，SCI，JCR Q1','2026, SCI-indexed, JCR Q1']],
+ [['開發 DRRGS 災害應變報告系統','Developer of the DRRGS report system'],['經濟部水利署團隊自 2025 年起採用','Adopted by a Water Resources Agency team since 2025']]];
+const EDU=[['2023.9 – 2026.6',['國立臺灣科技大學','National Taiwan University of Science and Technology'],['營建工程系碩士，資訊科技組<br>GPA 3.79 / 4.30<br>修課：物件導向程式設計、營建資訊系統軟體工程、人工智慧於營建工程應用、人機互動、雲端營建管理與決策支援','M.S., Civil and Construction Engineering, Information Technology<br>GPA 3.79 / 4.30<br>Coursework: Object-Oriented Programming, Software Engineering in Construction Information Systems, Applications of AI in Construction Engineering, Human-Computer Interaction, Cloud-based Construction Management and Decision Support']],
+ ['2019.9 – 2023.6',['國立臺北科技大學','National Taipei University of Technology'],['土木工程系學士<br>GPA 3.70 / 4.00，排名 2 / 100<br>修課：微積分、程式設計、資料庫設計、大數據分析、地理資訊系統','B.S., Civil Engineering<br>GPA 3.70 / 4.00, rank 2 / 100<br>Coursework: Calculus, Fundamentals of Programming, Database Design, Big Data Analysis, Geographic Information Systems']]];
+const SKILLS=[[['程式語言','Programming'],['Python、JavaScript、HTML/CSS、SQL、C++、C#','Python, JavaScript, HTML/CSS, SQL, C++, C#']],
+ [['AI 與資訊檢索','AI, NLP and retrieval'],['大型語言模型、RAG、提示工程（思維鏈、少樣本）、嵌入向量、向量搜尋、問答系統、RAG 評估','Large language models, RAG, prompt engineering (chain-of-thought, few-shot), embeddings, vector search, question answering, RAG evaluation']],
+ [['框架與工具','Frameworks and tools'],['OpenAI API、Gemini API、LangChain、Hugging Face、FAISS、OpenCV、RAGAS、Flask、REST API、Selenium、BeautifulSoup、Scrapy、Git、GitHub、MySQL','OpenAI API, Gemini API, LangChain, Hugging Face, FAISS, OpenCV, RAGAS, Flask, REST APIs, Selenium, BeautifulSoup, Scrapy, Git, GitHub, MySQL']],
+ [['語言','Languages'],['中文（母語）、英文','Mandarin Chinese (native), English']]];
+/* 每筆：[名稱, 職稱與時間, [條列…]] */
+const GROUPS=[
+ [['工作經驗','Work experience'],[
+  [['國立臺灣科技大學','National Taiwan University of Science and Technology'],['營建工程系研究助理，2025.8 – 2026.7','Research Assistant, Civil and Construction Engineering, Aug 2025 – Jul 2026'],[
+   ['為 2026 年國科會計畫「災害應變報告生成系統」（NT$1,053,000）撰寫研究設計與主要計畫書，同時維持水利署的報告生成服務。','Developed the research design and primary proposal for the 2026 NSTC-funded “Disaster Response Report Generation System” project (NT$1,053,000), while maintaining report-generation services for the Water Resources Agency.'],
+   ['撰寫災害應變 AI、多模態降雨預報與工程教育研究的計畫書和論文手稿。','Authored proposals and manuscripts on disaster-response AI, multimodal rainfall forecasting and engineering education research.']]],
+  [['智齡科技（Jubo）','Smart Ageing Tech Co., Ltd. (Jubo)'],['長照客服兼職助理，2024.1 – 2024.3、2025.9 – 2026.7','Part-time Assistant, Long-term Care Customer Service, Jan – Mar 2024, Sep 2025 – Jul 2026'],[
+   ['為長照專業人員線上學習平台評估一套企業級進階 RAG 客服平台，找出服務穩定度與準確度的問題，作為決定不導入的依據。','Evaluated an enterprise Advanced-RAG customer-service platform for the Long-term Care Professionals E-Learning Platform, identifying stability and accuracy issues that informed a decision not to adopt it.'],
+   ['用 Python 與 API 串接做出 LINE 客服流程原型，並自動把 Google 試算表資料傳送到廠商 API。','Built a prototype LINE-based service workflow with Python and API integration, and automated the transfer of Google Sheets data to the vendor’s API.']]]]],
+ [['AI 應用與災害應變專案','Applied AI and disaster response'],[
+  [['2026 臺北市水災應變兵棋推演','2026 Taipei City Flood Response Tabletop Exercise'],['評核官幕僚，2026','Evaluator Support Staff, 2026'],[
+   ['以結構化提示和 LLM 彙整跨機關演練紀錄與參與者回饋，支援評核；參與單位包含 20 多個市府機關與公用事業單位。','Used structured prompting and LLMs to synthesize exercise records and participant feedback for evaluators, across more than 20 city agencies and utility partners.'],
+   ['產出的分析經承辦人員審閱後，納入臺北市突發性降雨推演的正式檢討報告。','After responsible staff review, the analysis was incorporated into the official after-action report for the city’s sudden-rainfall exercise.']]],
+  [['2026 中央災害應變中心與水利署災害應變演練','2026 Central Emergency Operation Center and Water Resources Agency exercises'],['應變演練場控，2026','Assistant Controller, 2026'],[
+   ['協調 14 個中央機關參與的應變中心演練，以及水利署內部指揮所預演的人力分配與現場替補。','Coordinated staffing and on-site substitutions for the center’s exercise, spanning 14 central government agencies, and for the agency’s internal command-post rehearsal.']]]]],
+ [['領導與教學','Leadership and teaching'],[
+  [['台科大 TTRC（Top Tier Research Club）','NTUST TTRC (Top Tier Research Club)'],['創社社長，2025.1 – 2025.7','Founding President, Jan – Jul 2025'],[
+   ['創立 60 人的跨校研究生社群，與臺灣大學建立固定的學術交流，共舉辦 12 場學者與業界講座及交流活動。','Launched a 60-member cross-university graduate research community with recurring exchange with National Taiwan University, organizing 12 scholar and industry talks and networking events.']]],
+  [['臺大 TTRC（Top Tier Research Club）','NTU TTRC (Top Tier Research Club)'],['公關長，2025.1 – 2025.7','Public Relations Lead, Jan – Jul 2025'],[
+   ['在 Instagram、Facebook 與兩校社群推廣活動，協助活動人數從約 20 人成長到 60 人。','Promoted cross-campus events on Instagram, Facebook and campus communities, contributing to growth from about 20 to 60 participants.']]],
+  [['國立臺灣科技大學教學助理','Teaching Assistant, NTUST'],['2024 春季 – 2025 春季','Spring 2024 – Spring 2025'],[
+   ['協助三個學期的營建工程基礎課程，共 302 位學生，負責評量設計、評分、輔導、校外參訪、學習成效分析與 Arduino 除錯。','Supported three semesters of foundational construction-engineering courses for 302 students: assessment design, grading, mentoring, field visits, learning-outcome analysis and Arduino debugging.']]]]],
+ [['獲獎與研究補助','Honors and research funding'],[
+  [['國科會研究計畫「災害應變報告生成系統」','NSTC Research Grant, “Disaster Response Report Generation System”'],['2026，NT$1,053,000','2026, NT$1,053,000'],[['計畫主持人為 J. Y. Chen 教授，我是主要計畫撰寫人與系統開發者。','PI: Prof. J. Y. Chen. I was the primary proposal writer and system developer.']]],
+  [['國科會補助國內研究生出席國際學術會議','NSTC Subsidy for Domestic Graduate Students to Attend International Academic Conferences'],['2026，NT$30,000','2026, NT$30,000'],[]],
+  [['台科大營建工程系學生出國研修獎助','NTUST Civil and Construction Engineering Student Financial Aid for Study Abroad'],['2026，NT$20,000，系上規定的最高額度','2026, NT$20,000, the maximum under department policy'],[]]]]];
+/* 每筆：[標題, 作者, 出處, 完整引用, 論文連結] */
+const PUBS=[
+ [['期刊論文','Journal article'],[
+  ['DRRGS: An LLM-based disaster response report generation system with trustworthiness evaluation','Liu, M.-L., Chan, Y.-L., Tsai, M.-H., & Chen, J. Y.',['International Journal of Disaster Risk Reduction, 145, 106411（2026，SCI，JCR Q1）','International Journal of Disaster Risk Reduction, 145, 106411 (2026, SCI-indexed, JCR Q1)'],'Liu, M.-L., Chan, Y.-L., Tsai, M.-H., & Chen, J. Y. (2026). DRRGS: An LLM-based disaster response report generation system with trustworthiness evaluation. International Journal of Disaster Risk Reduction, 145, 106411. https://doi.org/10.1016/j.ijdrr.2026.106411','https://doi.org/10.1016/j.ijdrr.2026.106411']]],
+ [['研討會論文與發表','Conference papers and presentations'],[
+  ['Disaster response report generation system','Liu, M.-L., & Chen, J. Y.',['ISARC 2026，新加坡，口頭發表','ISARC 2026, Singapore, oral presentation'],'Liu, M.-L., & Chen, J. Y. (2026). Disaster response report generation system. The 43rd International Symposium on Automation and Robotics in Construction (ISARC 2026), Singapore.'],
+  ['The application and evaluation of LLMs for automated disaster response report generation','Liu, M.-L., & Chen, J. Y.',['第 29 屆 SCEM 研討會，2025，高雄，口頭發表','The 29th SCEM / International Conference, 2025, Kaohsiung, oral presentation'],'Liu, M.-L., & Chen, J. Y. (2025). The application and evaluation of LLMs for automated disaster response report generation. The 29th Symposium on Construction Engineering and Management / International Conference (SCEM), Kaohsiung, Taiwan.'],
+  ['Application of large language models in the preparation of disaster response work reports','Liu, M.-L., Cheng, Y.-J., Chen, J. Y., & Tsai, M.-H.',['第 19 屆 APRU Multi-Hazards Symposium，2024，臺北，海報發表','The 19th APRU Multi-Hazards Symposium, 2024, Taipei, poster presentation'],'Liu, M.-L., Cheng, Y.-J., Chen, J. Y., & Tsai, M.-H. (2024). Application of large language models in the preparation of disaster response work reports. The 19th Association of Pacific Rim Universities (APRU) Multi-Hazards Symposium, Taipei, Taiwan.']]],
+ [['準備中的手稿','Manuscript in preparation'],[
+  ['Integrating disaster risk reduction into foundational engineering education: A place-based, game-based, and spaced retrieval framework','Liu, M.-L., Tsai, M.-H., & Chen, J. Y.',['預計投稿 International Journal of Disaster Risk Reduction','For the International Journal of Disaster Risk Reduction']]]]];
+const CITE=PUBS[0][1][0][3];
+
+/* ===== 功能 ===== */
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)];
+let L=0,tt;
+const t=p=>p[L];
+const say=m=>{$('toast').textContent=m;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),2200)};
+const copy=async(s)=>{try{await navigator.clipboard.writeText(s);say(t(['已複製','Copied']))}catch{say(s)}};
+all('[data-en]').forEach(e=>e.dataset.zh=e.textContent);
+
+const arrow='<span class="round"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14M11 4l6 6-6 6"/></svg></span>';
+const cmp=([h,...a])=>`<span class="cmp"><small>${t(h)}</small>${a.map(([n,v])=>`<span>${Array.isArray(n)?t(n):n}<i style="width:${v/36*100}%">${v} ${t(['小時','hours'])}</i></span>`).join('')}</span>`;
+const grid=()=>{$('grid').innerHTML=WORKS.map((w,i)=>`<button class="card" data-w="${i}"><span class="pic" style="display:block">${w.media.call?w.media():w.media}</span><span class="meta"><small>${t(w.y)}</small><h3>${t(w.t)}</h3><span>${t(w.d)}</span>${w.cmp?cmp(w.cmp):''}<span class="go">${arrow}${t(w.film?['看影片與詳細內容','Watch the film and details']:['看詳細內容','View details'])}</span></span></button>`).join('')};
+const line=a=>a.map(([y,b,d])=>`<li><span>${y}</span><span><b>${t(b)}</b>${t(d)}</span></li>`).join('');
+const paint=()=>{
+ document.documentElement.lang=L?'en':'zh-Hant';
+ all('[data-en]').forEach(e=>e.textContent=L?e.dataset.en:e.dataset.zh);
+ const lab={lang:['Switch to English','切換成中文'],menu:['選單','Menu'],close:['關閉','Close']};
+ for(const k in lab)$(k).setAttribute('aria-label',t(lab[k]));
+ $('edu').innerHTML=line(EDU);$('skills').innerHTML=SKILLS.map(([a,b])=>`<div><dt>${t(a)}</dt><dd>${t(b)}</dd></div>`).join('');
+ $('groups').innerHTML=GROUPS.map(([h,a])=>`<div class="group"><h3>${t(h)}</h3><div>${a.map(([n,m,l])=>`<div class="job"><b>${t(n)}</b><small>${t(m)}</small>${l.length?`<ul>${l.map(x=>`<li>${t(x)}</li>`).join('')}</ul>`:''}</div>`).join('')}</div></div>`).join('');
+ $('pubs').innerHTML=PUBS.map(([h,a],i)=>`<div class="group"><h3>${t(h)}</h3><div>${a.map(([n,w,v,c,u],k)=>`<div class="pub"><div><b>${n}</b><small>${w.replace(/&/g,'&amp;')}</small><small>${t(v)}</small></div><div class="row">${u?`<a class="btn main" href="${u}" target="_blank" rel="noopener">${t(['閱讀論文','Read paper'])} ↗</a>`:''}${c?`<button class="btn" data-cite="${i}-${k}">${t(['複製引用','Copy citation'])}</button>`:''}</div></div>`).join('')}</div></div>`).join('');
+ $('facts').innerHTML=FACTS.map(([a,b])=>`<li><b>${t(a)}</b>${t(b)}</li>`).join('');grid()};
+const open=(i,play)=>{const w=WORKS[i];$('film').hidden=!w.film;$('dpic').hidden=!w.top;$('dpic').classList.toggle('strip',w.top==='edu-sites.jpg');$('dpic').classList.toggle('high',w.top==='crack-setup.jpg');$('dpic').innerHTML=w.top?`<img src="${w.top}" alt="">`:'';$('dk').textContent=t(w.y);$('dt').textContent=t(w.t);
+ $('figs').innerHTML=w.figs.filter(f=>!f.en||t([0,1])).map(f=>f.flow?`<figure class="fig"><ol class="flow">${f.flow.map(([a,b])=>`<li><b>${t(a)}</b>${t(b)}</li>`).join('')}</ol><figcaption>${t(f.c)}</figcaption></figure>`:f.svg?`<figure class="fig"><div>${f.svg()}</div><figcaption>${t(f.c)}</figcaption></figure>`:`<figure style="flex-grow:${f.w/f.h}" class="${f.w>1600||f.wide?'fig':f.w>600?'mid':''}"><div><img src="${f.s}" width="${f.w}" height="${f.h}" alt="${t(f.c)}"></div><figcaption>${t(f.c)}${f.cite?t(['，出自 Liu 等人（2026），',', from Liu et al. (2026), '])+'<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>':''}</figcaption></figure>`).join('');
+ $('dd').innerHTML=w.more.map(([a,b])=>`<dt>${t(a)}</dt><dd>${t(b)}</dd>`).join('');$('dlg').showModal();$('dlg').scrollTop=0;if(w.film&&play)$('film').play().catch(()=>{})};
+const menu=o=>{$('nav').classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o)};
+
+$('lang').onclick=()=>{L=1-L;try{localStorage.setItem('lang',L)}catch{}paint()};
+$('menu').onclick=()=>menu(!$('nav').classList.contains('open'));
+$('mail').onclick=()=>copy('lulu8994@gmail.com');
+$('dlg').addEventListener('close',()=>$('film').pause());
+$('close').onclick=()=>$('dlg').close();
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+ if(b=q('.card'))open(+b.dataset.w,!!q('.play'));
+ else if(b=q('[data-cite]')){const [i,k]=b.dataset.cite.split('-');copy(PUBS[i][1][k][3])}
+ if(q('nav a')||!q('header'))menu(false)});
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,button.round');if(!b)return;
+ const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.createElement('i');s.className='rip';
+ s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.append(s);setTimeout(()=>s.remove(),650)});
+const secs=['about','works','experience','research'].map($);
+const spy=()=>{document.querySelector('header').classList.toggle('on',scrollY>40);
+ const now=secs.filter(s=>s.getBoundingClientRect().top<innerHeight*.4).pop();
+ all('nav a:not(.btn)').forEach(a=>a.classList.toggle('now',!!now&&a.hash==='#'+now.id))};
+addEventListener('scroll',spy,{passive:true});
+try{L=+localStorage.getItem('lang')?1:0}catch{}
+paint();spy();
+}
+</script>
+</body>
+</html>
